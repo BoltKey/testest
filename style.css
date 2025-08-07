@@ -1,0 +1,62 @@
+button {
+  margin: 5px;
+  width: 100px;
+  height: 100px;
+}
+
+.drill {
+  width: 50px;
+  height: 50px;
+  background-image: url(assets/drill.png);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.drill-1 {
+  background-image: url(assets/drill1.png);
+}
+.drill-2 {
+  background-image: url(assets/drill2.png);
+}
+.drill-3 {
+  background-image: url(assets/drill3.png);
+}
+.drill-4 {
+  background-image: url(assets/drill4.png);
+}
+.drill-5 {
+  background-image: url(assets/drill5.png);
+}
+.drill-6 {
+  background-image: url(assets/drill6.png);
+}
+
+#drill-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+  background-color: #ffffff;
+  transition: background-color 0.1s ease;
+  height: 200px;
+  width: 100%;
+}
+
+.drill-slot {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  flex-wrap: wrap;
+  max-height: 110px;
+  flex-basis: 110px;
+}
+
+#drill-container.correct {
+  background-color: #20ff54;
+}
+
+#drill-container.wrong {
+  background-color: #ff2335;
+}
